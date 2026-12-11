@@ -1,0 +1,40 @@
+tax_year,category_letter,band_weekly_gbp,rate_percent,source_url
+2026-27,A,129 to 242,0,https://www.gov.uk/national-insurance-rates-letters
+2026-27,A,242.01 to 967,8,https://www.gov.uk/national-insurance-rates-letters
+2026-27,A,over 967,2,https://www.gov.uk/national-insurance-rates-letters
+2026-27,B,129 to 242,0,https://www.gov.uk/national-insurance-rates-letters
+2026-27,B,242.01 to 967,1.85,https://www.gov.uk/national-insurance-rates-letters
+2026-27,B,over 967,2,https://www.gov.uk/national-insurance-rates-letters
+2026-27,D,129 to 242,0,https://www.gov.uk/national-insurance-rates-letters
+2026-27,D,242.01 to 967,2,https://www.gov.uk/national-insurance-rates-letters
+2026-27,D,over 967,2,https://www.gov.uk/national-insurance-rates-letters
+2026-27,E,129 to 242,0,https://www.gov.uk/national-insurance-rates-letters
+2026-27,E,242.01 to 967,1.85,https://www.gov.uk/national-insurance-rates-letters
+2026-27,E,over 967,2,https://www.gov.uk/national-insurance-rates-letters
+2026-27,F,129 to 242,0,https://www.gov.uk/national-insurance-rates-letters
+2026-27,F,242.01 to 967,8,https://www.gov.uk/national-insurance-rates-letters
+2026-27,F,over 967,2,https://www.gov.uk/national-insurance-rates-letters
+2026-27,H,129 to 242,0,https://www.gov.uk/national-insurance-rates-letters
+2026-27,H,242.01 to 967,8,https://www.gov.uk/national-insurance-rates-letters
+2026-27,H,over 967,2,https://www.gov.uk/national-insurance-rates-letters
+2026-27,I,129 to 242,0,https://www.gov.uk/national-insurance-rates-letters
+2026-27,I,242.01 to 967,1.85,https://www.gov.uk/national-insurance-rates-letters
+2026-27,I,over 967,2,https://www.gov.uk/national-insurance-rates-letters
+2026-27,J,129 to 242,0,https://www.gov.uk/national-insurance-rates-letters
+2026-27,J,242.01 to 967,2,https://www.gov.uk/national-insurance-rates-letters
+2026-27,J,over 967,2,https://www.gov.uk/national-insurance-rates-letters
+2026-27,L,129 to 242,0,https://www.gov.uk/national-insurance-rates-letters
+2026-27,L,242.01 to 967,2,https://www.gov.uk/national-insurance-rates-letters
+2026-27,L,over 967,2,https://www.gov.uk/national-insurance-rates-letters
+2026-27,M,129 to 242,0,https://www.gov.uk/national-insurance-rates-letters
+2026-27,M,242.01 to 967,8,https://www.gov.uk/national-insurance-rates-letters
+2026-27,M,over 967,2,https://www.gov.uk/national-insurance-rates-letters
+2026-27,N,129 to 242,0,https://www.gov.uk/national-insurance-rates-letters
+2026-27,N,242.01 to 967,8,https://www.gov.uk/national-insurance-rates-letters
+2026-27,N,over 967,2,https://www.gov.uk/national-insurance-rates-letters
+2026-27,V,129 to 242,0,https://www.gov.uk/national-insurance-rates-letters
+2026-27,V,242.01 to 967,8,https://www.gov.uk/national-insurance-rates-letters
+2026-27,V,over 967,2,https://www.gov.uk/national-insurance-rates-letters
+2026-27,Z,129 to 242,0,https://www.gov.uk/national-insurance-rates-letters
+2026-27,Z,242.01 to 967,2,https://www.gov.uk/national-insurance-rates-letters
+2026-27,Z,over 967,2,https://www.gov.uk/national-insurance-rates-letters

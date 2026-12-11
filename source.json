@@ -1,11 +1,12 @@
 {
-  "sourceId": "uk-income-tax-ni-rates",
-  "url": "https://www.gov.uk/income-tax-rates",
-  "otherUrls": [
-    "https://www.gov.uk/government/publications/rates-and-allowances-national-insurance-contributions/rates-and-allowances-national-insurance-contributions"
+  "name": "UK income tax and National Insurance rates by tax year",
+  "licence": "Open Government Licence v3.0",
+  "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+  "publisher": "HMRC via GOV.UK",
+  "fetched": "2026-12-11",
+  "sources": [
+    {"file": "income-tax-bands.csv", "url": "https://www.gov.uk/income-tax-rates", "years": ["2026-27", "2025-26"]},
+    {"file": "employee-ni-rates.csv", "url": "https://www.gov.uk/national-insurance-rates-letters", "years": ["2026-27"]}
   ],
-  "licence": "OGL-v3.0",
-  "licenceUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
-  "date": "2026-12-11",
-  "rows": 31
+  "omitted": "Earlier years, Scottish rates, employer NI, Class 2/4 NI, 2025-26 NI: not verified from gov.uk yet"
 }

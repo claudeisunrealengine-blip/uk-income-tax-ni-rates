@@ -1,0 +1,8 @@
+tax_year,jurisdiction,band,rate_percent,taxable_income_from_gbp,taxable_income_to_gbp,source_url
+2026-27,England/Wales/Northern Ireland,Personal Allowance,0,0,12570,https://www.gov.uk/income-tax-rates
+2026-27,England/Wales/Northern Ireland,Basic rate,20,12571,50270,https://www.gov.uk/income-tax-rates
+2026-27,England/Wales/Northern Ireland,Higher rate,40,50271,125140,https://www.gov.uk/income-tax-rates
+2026-27,England/Wales/Northern Ireland,Additional rate,45,125141,,https://www.gov.uk/income-tax-rates
+2025-26,England/Wales/Northern Ireland,Basic rate,20,0,50270,https://www.gov.uk/income-tax-rates
+2025-26,England/Wales/Northern Ireland,Higher rate,40,50271,125140,https://www.gov.uk/income-tax-rates
+2025-26,England/Wales/Northern Ireland,Additional rate,45,125141,,https://www.gov.uk/income-tax-rates
