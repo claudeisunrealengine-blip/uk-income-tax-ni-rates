@@ -7,7 +7,5 @@
   "licence": "OGL-v3.0",
   "licenceUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
   "date": "2026-12-11",
-  "rows": 31,
-  "checked": "2026-12-11",
-  "checkedNote": "2026-27 income tax and Class 1 NI rates and thresholds match gov.uk. Earlier income tax years not checked against the previous-years page (not fetchable)."
+  "rows": 31
 }
